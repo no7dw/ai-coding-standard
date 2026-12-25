@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="860" viewBox="0 0 1600 860">
+  <rect width="1600" height="860" fill="#F6F3EC"/>
+  <text x="48" y="56" fill="#0E6B67" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6">AFTER THE CODE WORKS</text>
+  <text x="48" y="104" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="36" font-weight="700">Simplify the change, then review it.</text>
+  <text x="48" y="146" fill="#5E6A78" font-family="Helvetica, Arial, sans-serif" font-size="18">Run both Codex steps on the feature branch before asking a teammate to review.</text>
+  <rect x="51" y="190" width="350" height="390" rx="18" fill="#E4DDD2"/><rect x="48" y="186" width="350" height="390" rx="18" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <circle cx="84" cy="228" r="18" fill="#17324D"/>
+  <text x="84" y="234" text-anchor="middle" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700">1</text>
+  <text x="114" y="226" fill="#17324D" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700">ON THE FEATURE BRANCH</text>
+  <text x="114" y="254" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700">Working change</text>
+  <circle cx="82" cy="320" r="5" fill="#17324D"/>
+  <text x="100" y="326" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18">Tests already pass</text>
+  <circle cx="82" cy="384" r="5" fill="#17324D"/>
+  <text x="100" y="390" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18">Scope is the ticket</text>
+  <circle cx="82" cy="448" r="5" fill="#17324D"/>
+  <text x="100" y="454" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18">No drive-by edits</text>
+  <path d="M404 360 l12 6 l-12 6" fill="none" stroke="#8AA39A" stroke-width="2"/>
+  <rect x="429" y="190" width="350" height="390" rx="18" fill="#E4DDD2"/><rect x="426" y="186" width="350" height="390" rx="18" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <circle cx="462" cy="228" r="18" fill="#8A5A12"/>
+  <text x="462" y="234" text-anchor="middle" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700">2</text>
+  <text x="492" y="226" fill="#8A5A12" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700">SKILL, BEFORE REVIEW</text>
+  <text x="492" y="254" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700">Code Simplifier</text>
+  <circle cx="460" cy="320" r="5" fill="#8A5A12"/>
+  <text x="478" y="326" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18">Read the surrounding code</text>
+  <circle cx="460" cy="384" r="5" fill="#8A5A12"/>
+  <text x="478" y="390" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18">Shorten the hard path</text>
+  <circle cx="460" cy="448" r="5" fill="#8A5A12"/>
+  <text x="478" y="454" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18">Keep behavior and API</text>
+  <path d="M782 360 l12 6 l-12 6" fill="none" stroke="#8AA39A" stroke-width="2"/>
+  <rect x="807" y="190" width="350" height="390" rx="18" fill="#E4DDD2"/><rect x="804" y="186" width="350" height="390" rx="18" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <circle cx="840" cy="228" r="18" fill="#245C86"/>
+  <text x="840" y="234" text-anchor="middle" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700">3</text>
+  <text x="870" y="226" fill="#245C86" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700">AGENT, THEN A HUMAN</text>
+  <text x="870" y="254" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700">Code Reviewer</text>
+  <circle cx="838" cy="320" r="5" fill="#245C86"/>
+  <text x="856" y="326" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18">Correctness first</text>
+  <circle cx="838" cy="384" r="5" fill="#245C86"/>
+  <text x="856" y="390" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18">Tests and failure modes</text>
+  <circle cx="838" cy="448" r="5" fill="#245C86"/>
+  <text x="856" y="454" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18">Findings, with file paths</text>
+  <path d="M1160 360 l12 6 l-12 6" fill="none" stroke="#8AA39A" stroke-width="2"/>
+  <rect x="1185" y="190" width="350" height="390" rx="18" fill="#E4DDD2"/><rect x="1182" y="186" width="350" height="390" rx="18" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <circle cx="1218" cy="228" r="18" fill="#1E7A4D"/>
+  <text x="1218" y="234" text-anchor="middle" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700">4</text>
+  <text x="1248" y="226" fill="#1E7A4D" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700">HUMAN APPROVAL</text>
+  <text x="1248" y="254" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700">Open the request</text>
+  <circle cx="1216" cy="320" r="5" fill="#1E7A4D"/>
+  <text x="1234" y="326" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18">MR or PR into develop</text>
+  <circle cx="1216" cy="384" r="5" fill="#1E7A4D"/>
+  <text x="1234" y="390" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18">CI green, including tests</text>
+  <circle cx="1216" cy="448" r="5" fill="#1E7A4D"/>
+  <text x="1234" y="454" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18">Delete the feature branch</text>
+  <rect x="48" y="604" width="734" height="210" rx="16" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <text x="72" y="648" fill="#8A5A12" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700">SIMPLIFIER</text>
+  <text x="72" y="686" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18">~/.codex/skills/code-simplifier</text>
+  <text x="72" y="722" fill="#5E6A78" font-family="Helvetica, Arial, sans-serif" font-size="16">Prompt: use $code-simplifier on this diff.</text>
+  <text x="72" y="768" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">Stop if the only clear fix is a new design.</text>
+  <rect x="806" y="604" width="746" height="210" rx="16" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <text x="830" y="648" fill="#245C86" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700">REVIEWER</text>
+  <text x="830" y="686" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18">~/.codex/agents/code-reviewer.toml</text>
+  <text x="830" y="722" fill="#5E6A78" font-family="Helvetica, Arial, sans-serif" font-size="16">Findings first: severity, file, why it matters.</text>
+  <text x="830" y="768" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">A human still approves the merge.</text>
+</svg>

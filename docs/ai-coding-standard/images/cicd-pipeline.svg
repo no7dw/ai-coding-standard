@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980">
+  <rect width="1600" height="980" fill="#F6F3EC"/>
+  <text x="48" y="56" fill="#0E6B67" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6">CI/CD</text>
+  <text x="48" y="104" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="36" font-weight="700">Four stages. Two hosts. No regional variant.</text>
+  <text x="48" y="146" fill="#5E6A78" font-family="Helvetica, Arial, sans-serif" font-size="18">Name the jobs lint, unit, integration, and package on GitHub Actions and on GitLab CI.</text>
+  <rect x="51" y="188" width="352" height="250" rx="16" fill="#E4DDD2"/><rect x="48" y="184" width="352" height="250" rx="16" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <rect x="48" y="184" width="8" height="250" fill="#0E6B67"/>
+  <text x="80" y="232" fill="#0E6B67" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700">01</text>
+  <text x="80" y="270" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700">lint</text>
+  <text x="80" y="320" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">pre-commit --all-files</text>
+  <text x="80" y="352" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">Same config as the laptop</text>
+  <text x="80" y="384" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">A rewrite fails the job</text>
+  <path d="M404 304.0 l10 5 l-10 5" fill="none" stroke="#8AA39A" stroke-width="2"/>
+  <rect x="427" y="188" width="352" height="250" rx="16" fill="#E4DDD2"/><rect x="424" y="184" width="352" height="250" rx="16" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <rect x="424" y="184" width="8" height="250" fill="#245C86"/>
+  <text x="456" y="232" fill="#245C86" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700">02</text>
+  <text x="456" y="270" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700">unit</text>
+  <text x="456" y="320" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">No network</text>
+  <text x="456" y="352" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">No Docker</text>
+  <text x="456" y="384" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">The language test runner</text>
+  <path d="M780 304.0 l10 5 l-10 5" fill="none" stroke="#8AA39A" stroke-width="2"/>
+  <rect x="803" y="188" width="352" height="250" rx="16" fill="#E4DDD2"/><rect x="800" y="184" width="352" height="250" rx="16" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <rect x="800" y="184" width="8" height="250" fill="#1E7A4D"/>
+  <text x="832" y="232" fill="#1E7A4D" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700">03</text>
+  <text x="832" y="270" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700">integration</text>
+  <text x="832" y="320" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">Real database or queue</text>
+  <text x="832" y="352" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">Testcontainers or Compose</text>
+  <text x="832" y="384" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">Finish within 15 minutes</text>
+  <path d="M1156 304.0 l10 5 l-10 5" fill="none" stroke="#8AA39A" stroke-width="2"/>
+  <rect x="1179" y="188" width="352" height="250" rx="16" fill="#E4DDD2"/><rect x="1176" y="184" width="352" height="250" rx="16" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <rect x="1176" y="184" width="8" height="250" fill="#8A5A12"/>
+  <text x="1208" y="232" fill="#8A5A12" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700">04</text>
+  <text x="1208" y="270" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700">package</text>
+  <text x="1208" y="320" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">Only on a v* tag</text>
+  <text x="1208" y="352" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">After integration is green</text>
+  <text x="1208" y="384" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">Publish from master</text>
+  <text x="48" y="490" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700">When the stages run</text>
+  <rect x="51" y="518" width="1504" height="86" rx="14" fill="#E4DDD2"/><rect x="48" y="514" width="1504" height="86" rx="14" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <rect x="48" y="514" width="8" height="86" fill="#17324D"/>
+  <text x="80" y="550" fill="#17324D" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700">MERGE REQUEST</text>
+  <text x="80" y="578" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18">Into develop, release/*, hotfix/*, or master</text>
+  <text x="980" y="568" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">lint, unit, and integration</text>
+  <rect x="51" y="620" width="1504" height="86" rx="14" fill="#E4DDD2"/><rect x="48" y="616" width="1504" height="86" rx="14" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <rect x="48" y="616" width="8" height="86" fill="#0E6B67"/>
+  <text x="80" y="652" fill="#0E6B67" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700">NIGHTLY</text>
+  <text x="80" y="680" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18">develop only, once a day</text>
+  <text x="980" y="670" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">integration again, plus migrations</text>
+  <rect x="51" y="722" width="1504" height="86" rx="14" fill="#E4DDD2"/><rect x="48" y="718" width="1504" height="86" rx="14" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <rect x="48" y="718" width="8" height="86" fill="#8A5A12"/>
+  <text x="80" y="754" fill="#8A5A12" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700">RELEASE TAG</text>
+  <text x="80" y="782" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18">Annotated tag vX.Y.Z on master</text>
+  <text x="980" y="772" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">full pipeline, then package</text>
+  <text x="48" y="940" fill="#5E6A78" font-family="Helvetica, Arial, sans-serif" font-size="16">Integration starts its own database or queue. It never points at a shared regional dev database.</text>
+</svg>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="860" viewBox="0 0 1600 860">
+  <rect width="1600" height="860" fill="#F6F3EC"/>
+  <text x="48" y="56" fill="#0E6B67" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6">GIT-FLOW</text>
+  <text x="48" y="104" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="36" font-weight="700">Five branches. One meaning in every region.</text>
+  <text x="48" y="146" fill="#5E6A78" font-family="Helvetica, Arial, sans-serif" font-size="18">Colors match the git-flow diagram. Names are the git-flow CLI defaults.</text>
+  <rect x="48" y="190" width="1500" height="56" rx="12" fill="#17324D"/>
+  <text x="66" y="226" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Branch</text>
+  <text x="266" y="226" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Branch off from</text>
+  <text x="526" y="226" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Merge back into</text>
+  <text x="866" y="226" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Name</text>
+  <text x="1266" y="226" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Lifetime</text>
+  <rect x="48" y="258" width="1500" height="86" rx="12" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <rect x="48" y="258" width="8" height="86" fill="#C73E78"/>
+  <text x="70" y="310" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">feature</text>
+  <text x="270" y="310" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400">develop</text>
+  <text x="530" y="310" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400">develop</text>
+  <text x="870" y="310" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">feature/&lt;name&gt;</text>
+  <text x="1270" y="310" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400">One change, then delete</text>
+  <rect x="48" y="354" width="1500" height="86" rx="12" fill="#FBF9F5" stroke="#E3DDD4"/>
+  <rect x="48" y="354" width="8" height="86" fill="#C8960A"/>
+  <text x="70" y="406" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">develop</text>
+  <text x="270" y="406" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400">—</text>
+  <text x="530" y="406" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400">—</text>
+  <text x="870" y="406" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">develop</text>
+  <text x="1270" y="406" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400">Stays open</text>
+  <rect x="48" y="450" width="1500" height="86" rx="12" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <rect x="48" y="450" width="8" height="86" fill="#2E8B45"/>
+  <text x="70" y="502" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">release</text>
+  <text x="270" y="502" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400">develop</text>
+  <text x="530" y="502" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400">master and develop</text>
+  <text x="870" y="502" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">release/&lt;version&gt;</text>
+  <text x="1270" y="502" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400">Fixes and version only</text>
+  <rect x="48" y="546" width="1500" height="86" rx="12" fill="#FBF9F5" stroke="#E3DDD4"/>
+  <rect x="48" y="546" width="8" height="86" fill="#D23B3B"/>
+  <text x="70" y="598" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">hotfix</text>
+  <text x="270" y="598" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400">master</text>
+  <text x="530" y="598" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400">master and develop</text>
+  <text x="870" y="598" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">hotfix/&lt;version&gt;</text>
+  <text x="1270" y="598" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400">Production fix only</text>
+  <rect x="48" y="642" width="1500" height="86" rx="12" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <rect x="48" y="642" width="8" height="86" fill="#1C9AD0"/>
+  <text x="70" y="694" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">master</text>
+  <text x="270" y="694" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400">—</text>
+  <text x="530" y="694" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400">—</text>
+  <text x="870" y="694" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700">master</text>
+  <text x="1270" y="694" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400">Tagged releases only</text>
+  <rect x="48" y="748" width="1504" height="76" rx="12" fill="#F8EAEB" stroke="#E7C9CC"/>
+  <text x="72" y="780" fill="#8C3A42" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Hotfix exception</text>
+  <text x="240" y="780" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">If a release branch is open, merge the hotfix into that release branch instead of develop.</text>
+</svg>

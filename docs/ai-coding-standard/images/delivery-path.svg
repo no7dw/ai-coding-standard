@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760">
+  <rect width="1600" height="760" fill="#F6F3EC"/>
+  <text x="48" y="52" fill="#0E6B67" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6">AI-CODING-STANDARD</text>
+  <text x="48" y="98" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="36" font-weight="700">One delivery path for every region</text>
+  <text x="48" y="136" fill="#5E6A78" font-family="Helvetica, Arial, sans-serif" font-size="18">Branch names, hooks, review, and CI stages stay the same on GitHub and on GitLab.</text>
+  <defs><clipPath id="card0"><rect x="40" y="168" width="230" height="380" rx="18"/></clipPath></defs>
+  <rect x="43" y="172" width="230" height="380" rx="18" fill="#E4DDD2"/><rect x="40" y="168" width="230" height="380" rx="18" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <rect x="40" y="168" width="230" height="8" fill="#17324D" clip-path="url(#card0)"/>
+  <circle cx="76" cy="216" r="16" fill="#17324D"/>
+  <text x="76" y="221" text-anchor="middle" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700">01</text>
+  <text x="102" y="222" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700">Branch</text>
+  <text x="62" y="280" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">From develop</text>
+  <text x="62" y="314" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">feature/&lt;name&gt;</text>
+  <text x="62" y="348" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">Same names everywhere</text>
+  <rect x="56" y="436" width="198" height="88" rx="12" fill="#F7F4EE"/>
+  <text x="68" y="466" fill="#17324D" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700">RULE</text>
+  <text x="68" y="494" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="14">Do not commit on master.</text>
+  <path d="M275 318 h10 l-1 0" fill="none" stroke="#8AA39A" stroke-width="2"/>
+  <path d="M281 313 l6 5 l-6 5" fill="none" stroke="#8AA39A" stroke-width="2"/>
+  <defs><clipPath id="card1"><rect x="292" y="168" width="230" height="380" rx="18"/></clipPath></defs>
+  <rect x="295" y="172" width="230" height="380" rx="18" fill="#E4DDD2"/><rect x="292" y="168" width="230" height="380" rx="18" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <rect x="292" y="168" width="230" height="8" fill="#0E6B67" clip-path="url(#card1)"/>
+  <circle cx="328" cy="216" r="16" fill="#0E6B67"/>
+  <text x="328" y="221" text-anchor="middle" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700">02</text>
+  <text x="354" y="222" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700">Hooks</text>
+  <text x="314" y="280" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">Format and lint</text>
+  <text x="314" y="314" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">Scan for secrets</text>
+  <text x="314" y="348" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">Same commands in CI</text>
+  <rect x="308" y="436" width="198" height="88" rx="12" fill="#F7F4EE"/>
+  <text x="320" y="466" fill="#0E6B67" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700">RULE</text>
+  <text x="320" y="494" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="14">A skipped hook still fails CI.</text>
+  <path d="M527 318 h10 l-1 0" fill="none" stroke="#8AA39A" stroke-width="2"/>
+  <path d="M533 313 l6 5 l-6 5" fill="none" stroke="#8AA39A" stroke-width="2"/>
+  <defs><clipPath id="card2"><rect x="544" y="168" width="230" height="380" rx="18"/></clipPath></defs>
+  <rect x="547" y="172" width="230" height="380" rx="18" fill="#E4DDD2"/><rect x="544" y="168" width="230" height="380" rx="18" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <rect x="544" y="168" width="230" height="8" fill="#8A5A12" clip-path="url(#card2)"/>
+  <circle cx="580" cy="216" r="16" fill="#8A5A12"/>
+  <text x="580" y="221" text-anchor="middle" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700">03</text>
+  <text x="606" y="222" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700">Simplify</text>
+  <text x="566" y="280" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">code-simplifier</text>
+  <text x="566" y="314" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">Shorter, clearer code</text>
+  <text x="566" y="348" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">Behavior stays the same</text>
+  <rect x="560" y="436" width="198" height="88" rx="12" fill="#F7F4EE"/>
+  <text x="572" y="466" fill="#8A5A12" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700">RULE</text>
+  <text x="572" y="494" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="14">Do not change the public API.</text>
+  <path d="M779 318 h10 l-1 0" fill="none" stroke="#8AA39A" stroke-width="2"/>
+  <path d="M785 313 l6 5 l-6 5" fill="none" stroke="#8AA39A" stroke-width="2"/>
+  <defs><clipPath id="card3"><rect x="796" y="168" width="230" height="380" rx="18"/></clipPath></defs>
+  <rect x="799" y="172" width="230" height="380" rx="18" fill="#E4DDD2"/><rect x="796" y="168" width="230" height="380" rx="18" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <rect x="796" y="168" width="230" height="8" fill="#245C86" clip-path="url(#card3)"/>
+  <circle cx="832" cy="216" r="16" fill="#245C86"/>
+  <text x="832" y="221" text-anchor="middle" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700">04</text>
+  <text x="858" y="222" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700">Review</text>
+  <text x="818" y="280" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">code-reviewer agent</text>
+  <text x="818" y="314" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">Then a human reviewer</text>
+  <text x="818" y="348" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">On the same diff</text>
+  <rect x="812" y="436" width="198" height="88" rx="12" fill="#F7F4EE"/>
+  <text x="824" y="466" fill="#245C86" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700">RULE</text>
+  <text x="824" y="494" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="14">The agent does not approve.</text>
+  <path d="M1031 318 h10 l-1 0" fill="none" stroke="#8AA39A" stroke-width="2"/>
+  <path d="M1037 313 l6 5 l-6 5" fill="none" stroke="#8AA39A" stroke-width="2"/>
+  <defs><clipPath id="card4"><rect x="1048" y="168" width="230" height="380" rx="18"/></clipPath></defs>
+  <rect x="1051" y="172" width="230" height="380" rx="18" fill="#E4DDD2"/><rect x="1048" y="168" width="230" height="380" rx="18" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <rect x="1048" y="168" width="230" height="8" fill="#1E7A4D" clip-path="url(#card4)"/>
+  <circle cx="1084" cy="216" r="16" fill="#1E7A4D"/>
+  <text x="1084" y="221" text-anchor="middle" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700">05</text>
+  <text x="1110" y="222" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700">Integrate</text>
+  <text x="1070" y="280" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">Real dependencies</text>
+  <text x="1070" y="314" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">Started in containers</text>
+  <text x="1070" y="348" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">A red job blocks merge</text>
+  <rect x="1064" y="436" width="198" height="88" rx="12" fill="#F7F4EE"/>
+  <text x="1076" y="466" fill="#1E7A4D" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700">RULE</text>
+  <text x="1076" y="494" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="14">No shared dev database.</text>
+  <path d="M1283 318 h10 l-1 0" fill="none" stroke="#8AA39A" stroke-width="2"/>
+  <path d="M1289 313 l6 5 l-6 5" fill="none" stroke="#8AA39A" stroke-width="2"/>
+  <defs><clipPath id="card5"><rect x="1300" y="168" width="230" height="380" rx="18"/></clipPath></defs>
+  <rect x="1303" y="172" width="230" height="380" rx="18" fill="#E4DDD2"/><rect x="1300" y="168" width="230" height="380" rx="18" fill="#FFFFFF" stroke="#E3DDD4"/>
+  <rect x="1300" y="168" width="230" height="8" fill="#8C3A42" clip-path="url(#card5)"/>
+  <circle cx="1336" cy="216" r="16" fill="#8C3A42"/>
+  <text x="1336" y="221" text-anchor="middle" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700">06</text>
+  <text x="1362" y="222" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700">Release</text>
+  <text x="1322" y="280" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">Merge into master</text>
+  <text x="1322" y="314" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">Tag vX.Y.Z</text>
+  <text x="1322" y="348" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="16">Hotfix returns to develop</text>
+  <rect x="1316" y="436" width="198" height="88" rx="12" fill="#F7F4EE"/>
+  <text x="1328" y="466" fill="#8C3A42" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700">RULE</text>
+  <text x="1328" y="494" fill="#1A2332" font-family="Helvetica, Arial, sans-serif" font-size="14">master stays releasable.</text>
+  <rect x="40" y="580" width="1520" height="140" rx="18" fill="#17324D"/>
+  <text x="68" y="636" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700">GitHub Actions and GitLab CI run this same path.</text>
+  <text x="68" y="676" fill="#D5E0EA" font-family="Helvetica, Arial, sans-serif" font-size="17">A region does not add its own branch type, hook, or pipeline stage.</text>
+</svg>
