@@ -230,4 +230,4 @@ When two services in different regions share an API, publish the OpenAPI (or equ
 3. Turn on the nightly schedule at 18:00 UTC.
 4. Add `package` on `v*` tags when the service publishes an artifact.
 
-Until step 2 is done, a repository may document a dated exception in its README: the integration job is present, and the tests that still need a shared database are listed with the date they will move. The exception expires with the 90-day window in the [index](README.md).
+Until step 2 is done, a repository may document a dated exception in its README: the integration job is present, and the tests that still need a shared database are listed with the date they will move. The exception expires with the 90-day window in the [index](../../README.md).

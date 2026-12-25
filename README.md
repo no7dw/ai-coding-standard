@@ -12,25 +12,25 @@ Proposal for every region. GitHub and GitLab follow the same rules.
 
 Each rule names a practice that already has a widely used tool, and then uses that tool's own defaults. A region keeps its tracker and its host. It uses the same branch types, the same hooks, and the same CI stage names.
 
-![One delivery path for every region](images/delivery-path.png)
+![One delivery path for every region](docs/ai-coding-standard/images/delivery-path.png)
 
 ## Decisions
 
 | Topic | Decision | Detail |
 | --- | --- | --- |
-| Branching | git-flow, run with the git-flow AVH CLI | [`git-branching.md`](git-branching.md) |
+| Branching | git-flow, run with the git-flow AVH CLI | [`git-branching.md`](docs/ai-coding-standard/git-branching.md) |
 | Production branch | `master` | Rename GitHub's default `main` at creation |
 | Default branch | `develop` | New clones and the nightly job start here |
 | History | Merge commit (`--no-ff`) | Squash and rebase merges stay off |
-| Python | 3.14, uv, Ruff's defaults, mypy `--strict` | [`python.md`](python.md) |
-| TypeScript / JavaScript | Node.js 26 LTS, pnpm, Biome using Prettier's defaults | [`typescript-javascript.md`](typescript-javascript.md) |
-| Java | 25 LTS, google-java-format via Spotless, the build tool's own integration split | [`java.md`](java.md) |
-| After the code works | Code Simplifier, then Code Reviewer | [`code-simplify-agent.md`](code-simplify-agent.md) |
-| Agent instructions | One root `AGENTS.md`, the [agents.md](https://agents.md) format | [`agents.md`](agents.md) |
-| CI lint | `pre-commit run --all-files` | [`cicd-integration-tests.md`](cicd-integration-tests.md) |
+| Python | 3.14, uv, Ruff's defaults, mypy `--strict` | [`python.md`](docs/ai-coding-standard/python.md) |
+| TypeScript / JavaScript | Node.js 26 LTS, pnpm, Biome using Prettier's defaults | [`typescript-javascript.md`](docs/ai-coding-standard/typescript-javascript.md) |
+| Java | 25 LTS, google-java-format via Spotless, the build tool's own integration split | [`java.md`](docs/ai-coding-standard/java.md) |
+| After the code works | Code Simplifier, then Code Reviewer | [`code-simplify-agent.md`](docs/ai-coding-standard/code-simplify-agent.md) |
+| Agent instructions | One root `AGENTS.md`, the [agents.md](https://agents.md) format | [`agents.md`](docs/ai-coding-standard/agents.md) |
+| CI lint | `pre-commit run --all-files` | [`cicd-integration-tests.md`](docs/ai-coding-standard/cicd-integration-tests.md) |
 | CI stages | `lint`, `unit`, `integration`, `package` | Same page |
 
-![Same gate for Python, TypeScript, and Java](images/language-gates.png)
+![Same gate for Python, TypeScript, and Java](docs/ai-coding-standard/images/language-gates.png)
 
 ## What stays the same in every region
 
@@ -44,11 +44,11 @@ Each rule names a practice that already has a widely used tool, and then uses th
 
 ## How to read this
 
-1. [Git branching](git-branching.md) for the model, the CLI, tags, and merge rules.
-2. The language page for the repository files: [Python](python.md), [TypeScript and JavaScript](typescript-javascript.md), or [Java](java.md).
-3. [Code Simplifier and Code Reviewer](code-simplify-agent.md) for the step between "tests pass" and "please review".
-4. [CI and integration tests](cicd-integration-tests.md) for the pipeline that both hosts run.
-5. [AGENTS.md](agents.md) for the file every repository commits so coding agents share one set of commands.
+1. [Git branching](docs/ai-coding-standard/git-branching.md) for the model, the CLI, tags, and merge rules.
+2. The language page for the repository files: [Python](docs/ai-coding-standard/python.md), [TypeScript and JavaScript](docs/ai-coding-standard/typescript-javascript.md), or [Java](docs/ai-coding-standard/java.md).
+3. [Code Simplifier and Code Reviewer](docs/ai-coding-standard/code-simplify-agent.md) for the step between "tests pass" and "please review".
+4. [CI and integration tests](docs/ai-coding-standard/cicd-integration-tests.md) for the pipeline that both hosts run.
+5. [AGENTS.md](docs/ai-coding-standard/agents.md) for the file every repository commits so coding agents share one set of commands.
 
 Each language page is enough to set up a repository on its own. This page is the index and the decision list.
 

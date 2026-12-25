@@ -2,7 +2,7 @@
 
 This repository is the ai-coding-standard proposal. It is Markdown and diagrams. There is no application to build.
 
-Humans start at [README.md](README.md). The rules are in [docs/ai-coding-standard/README.md](docs/ai-coding-standard/README.md).
+Humans start at [README.md](README.md). That file is the decision list. Language pages and diagrams stay in `docs/ai-coding-standard/`.
 
 This file follows [agents.md](https://agents.md). It is standard Markdown. The closest `AGENTS.md` to an edited file wins. A user message in the chat overrides this file.
 
